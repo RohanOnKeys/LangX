@@ -144,4 +144,4 @@ Only `tests/unit` and the markdown link check run in CI. Integration tests, spik
 
 ## License
 
-Not yet chosen.
+Copyright (c) 2026 Rohan Pattanayak. Distributed under the Boost Software License, Version 1.0, the same license as HPX. See [`LICENSE_1_0.txt`](LICENSE_1_0.txt).
