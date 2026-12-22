@@ -58,7 +58,7 @@ Code: [`experiments/01_durable_langgraph/`](../../experiments/01_durable_langgra
 | Item | Value |
 |---|---|
 | Topology | `langx_root` (locality 0), 2 workers (4 in F5), coordinator in the trial process, one node |
-| Node | medusa04, 24 cores, kernel 5.14.0-611.13.1.el9_7 |
+| Node | medusa04: 2 x Intel Xeon Gold 6148 (2.40 GHz, 20 cores each, 1 thread per core), 40 cores, 92697 MB of memory; kernel 5.14.0-611.13.1.el9_7 at the time |
 | Python stack | Python 3.12.3, LangGraph 1.2.16, langgraph-checkpoint-sqlite 3.1.2 |
 | Detection hook | poll timeout 500 ms on every locality |
 | Graph | `research_agent`, width 8, 2 loops, 400 ms search latency (F6: width 16, 3 loops, 200 ms) |

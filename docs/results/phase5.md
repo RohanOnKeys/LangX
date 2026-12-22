@@ -60,7 +60,7 @@ Code: [`python/src/langx/island.py`](../../python/src/langx/island.py) and
 
 | Item | Value |
 |---|---|
-| Nodes | medusa02 to medusa08, 24 cores each; one node per role as listed per job |
+| Nodes | medusa02 to medusa08, each 2 x Intel Xeon Gold 6148 (2.40 GHz, 20 cores each, 1 thread per core), 40 cores, 92697 MB of memory; one node per role as listed per job |
 | Placement | root and coordinator on the first node; workers on the others, in turn |
 | Transport | TCP parcelport over the cluster network |
 | Launch | workers through `srun` steps inside the allocation, one helper per worker node |
